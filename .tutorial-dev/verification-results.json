@@ -1,0 +1,70 @@
+[
+  {
+    "width": 1440,
+    "viewport": 1440,
+    "scroll": 1425,
+    "body": 1425,
+    "themeRight": 1393,
+    "pass": true
+  },
+  {
+    "width": 768,
+    "viewport": 768,
+    "scroll": 753,
+    "body": 753,
+    "themeRight": 721,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "viewport": 390,
+    "scroll": 390,
+    "body": 390,
+    "themeRight": 374,
+    "pass": true
+  },
+  {
+    "width": 320,
+    "viewport": 320,
+    "scroll": 320,
+    "body": 320,
+    "themeRight": 211.5625,
+    "pass": true
+  },
+  {
+    "download": "requirements.txt",
+    "pass": true
+  },
+  {
+    "download": "common.py",
+    "pass": true
+  },
+  {
+    "download": "train.py",
+    "pass": true
+  },
+  {
+    "download": "evaluate.py",
+    "pass": true
+  },
+  {
+    "download": "xray.py",
+    "pass": true
+  },
+  {
+    "interaction": "Animation advances the computation",
+    "pass": true
+  },
+  {
+    "interaction": "Animation pauses",
+    "pass": true
+  },
+  {
+    "interaction": "Local trace file import",
+    "pass": true
+  },
+  {
+    "interaction": "Malformed trace error is visible",
+    "pass": true
+  }
+]
